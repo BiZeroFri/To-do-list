@@ -1,0 +1,85 @@
+#modal-overlay {
+    display: none;      /* Domyślnie ukryte */
+    position: fixed;    /* Przyklejone do ekranu */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;       /* Bardzo wysoka warstwa, żeby było PRZED wszystkim */
+}
+body 
+{
+    background-color: black;
+}
+#main
+{
+    width: 1000px;
+    background-color: #444444;
+    margin: 0 auto;
+    text-align: center;
+}
+#tabela
+{
+    display: table;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 800px;
+}
+#top th 
+{
+    width: 100px;
+    height: 30px;
+    background-color: #777777;
+}
+.godzina
+{
+    background-color: #666666;
+}
+th
+{
+    height: 50px;
+    background-color: #555555;
+   
+}
+.buttons
+{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.buttons div
+{
+    width:100px;
+    height:30px;
+    background-color: #777777;
+    padding-top: 10px;
+}
+#timer
+{
+    font-size: 40px;
+}
+#timer_tlo
+{
+    background-color: #5a5a5a;
+    margin: 0 auto;
+    width: 500px;
+    padding: 10px;
+}
+h1
+{
+    color: #eeeeee;
+}
+#add_task_form
+{
+    background-color: #333333;
+    width: 500px;
+    padding: 10px;
+    color:white;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    z-index: 999;
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE HTML>
+<head>
+
+<title>ToDoList</title>
+<meta charset="utf-8">
+<link rel="stylesheet" type="text/css" href="main.css">
+
+</head>
+<body>
+<div id="main">
+    <br>
+<h1>To Do List</h1>
+
+<div style="display:none;" id="add_task_form">
+    <h2>Add task</h2>
+    <input type="text" id="task_input" placeholder="Task name"><br><br>
+    <input type="color" id="color_input" value="#0000ff"><br><br>
+    <input type="time" id="start"><input type="time" id="stop"><br><br>
+    <button id="add_task"><b>Add</b></button>
+
+</div>
+
+<div style="position:relative;">
+<table id="tabela" style="position:relative;">
+    <tr id="top">
+        <th> - </th>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+        <th>Saturday</th>
+        <th>Sunday</th>
+    </tr>
+    <tr>
+        <th class="godzina">7:00</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">8:00</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th>Analiza</th>
+        <th>Prawo int</th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">9:00</th>
+        <th> C ++ </th>
+        <th> ASPF </th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">10:00</th>
+        <th> C ++ </th>
+        <th> Analiza </th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">11:00</th>
+        <th> C ++ </th>
+        <th> Analiza </th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">12:00</th>
+        <th></th>
+        <th> Grafika </th>
+        <th></th>
+        <th></th>
+        <th>SysOP/Graf</th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">13:00</th>
+        <th></th>
+        <th> Grafika </th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">14:00</th>
+        <th> Filozofia </th>
+        <th> Systemy OP</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">15:00</th>
+        <th> Filozofia </th>
+        <th> Systemy OP</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">16:00</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">17:00</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">18:00</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">19:00</th>
+        <th></th>
+        <th></th>
+        <th> Filozofia</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th class="godzina">20:00</th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+</table>
+</div>
+
+<br>
+<div class="buttons">
+<div id="save"><b>Save</b></div>
+<div id="load"><b>Load</b></div>
+</div>
+<br>
+<div id="timer_tlo">
+<h1>Timer</h1>
+<h2 id="timer">00:00:00</h2>
+<br>
+<div class="buttons">
+<div id="set_timer"><b>Set timer</b></div>
+<div  style="display: none;" id="reset_timer"><b>Reset timer</b></div>
+<input style="display: none;" type="number" id="time" placeholder="Time in minutes">
+</div>
+<br>
+</div>
+<br><br>
+<p>UwU</p>
+</div>
+<script src="script.js"></script>
+<script src="task_manager.js"></script>
+</body>
